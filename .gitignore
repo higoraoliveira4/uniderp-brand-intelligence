@@ -1,0 +1,29 @@
+.env
+.venv/
+__pycache__/
+.idea/
+data/python -c "import sys; print(sys.executable); print(sys.prefix != sys.base_prefix)"
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Configurações do PyCharm
+.idea/
+
+# Dados coletados e processados
+data/
+*.csv
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
